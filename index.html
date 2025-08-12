@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <title>Criminal Minds Map</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div id="app">
+  <div id="map"></div>
+  <div id="side">
+    <h3>Criminal Minds Map</h3>
+    <div class="legend">
+      <span class="dot s1"></span>S1　
+      <span class="dot s2"></span>S2　
+      <span class="dot s3"></span>S3　
+      <span class="dot s4"></span>S4　
+      <span class="dot s5"></span>S5　
+      <span class="dot s6"></span>S6　
+      <span class="dot s7"></span>S7　
+      <span class="dot s8"></span>S8
+      <span class="dot s9"></span>S9
+　    <span class="dot s10"></span>S10
+      <span class="dot s11"></span>S11
+      <span class="dot s12"></span>S12
+      <span class="dot s13"></span>S13
+      <span class="dot s14"></span>S14
+      <span class="dot s15"></span>S15
+
+      <span title="BAUは常時表示" style="margin-left:6px;">
+        <span style="font-size:14px;color:#FFD700;text-shadow:0 0 3px #000,0 0 6px rgba(0,0,0,.6);vertical-align:middle;">★</span>
+        BAU
+      </span><br>
+      ※ 都市は市中心、州のみは州都。
+    </div>
+
+    <details open><summary><b>S1（青）一覧</b></summary><div id="list-s1"></div></details>
+    <details open><summary><b>S2（赤）一覧</b></summary><div id="list-s2"></div></details>
+    <details open><summary><b>S3（緑）一覧</b></summary><div id="list-s3"></div></details>
+    <details open><summary><b>S4（橙）一覧</b></summary><div id="list-s4"></div></details>
+    <details open><summary><b>S5（紫）一覧</b></summary><div id="list-s5"></div></details>
+    <details open><summary><b>S6（ティール）一覧</b></summary><div id="list-s6"></div></details>
+    <details open><summary><b>S7（ピンク）一覧</b></summary><div id="list-s7"></div></details>
+    <details open><summary><b>S8（黄緑）一覧</b></summary><div id="list-s8"></div></details>
+    <details open><summary><b>S9（コバルトブルー）一覧</b></summary><div id="list-s9"></div></details>
+    <details open><summary><b>S10（バーントオレンジ）一覧</b></summary><div id="list-s10"></div></details>
+    <details open><summary><b>S11（ライラック）一覧</b></summary><div id="list-s11"></div></details>
+    <details open><summary><b>S12（ターコイズ）一覧</b></summary><div id="list-s12"></div></details>
+    <details open><summary><b>S13（チェリーレッド）一覧</b></summary><div id="list-s13"></div></details>
+   <details open><summary><b>S14（ゴールデンイエロー）一覧</b></summary><div id="list-s14"></div></details>
+   <details open><summary><b>S15（ディープスカイブルー）一覧</b></summary><div id="list-s15"></div></details>
+
+
+  </div>
+</div>
+
+<!-- タブ -->
+<div class="tabs">
+  <button class="tab-btn active" data-mode="all">すべて</button>
+  <button class="tab-btn" data-mode="s1">S1のみ</button>
+  <button class="tab-btn" data-mode="s2">S2のみ</button>
+  <button class="tab-btn" data-mode="s3">S3のみ</button>
+  <button class="tab-btn" data-mode="s4">S4のみ</button>
+  <button class="tab-btn" data-mode="s5">S5のみ</button>
+  <button class="tab-btn" data-mode="s6">S6のみ</button>
+  <button class="tab-btn" data-mode="s7">S7のみ</button>
+  <button class="tab-btn" data-mode="s8">S8のみ</button>
+  <button class="tab-btn" data-mode="s9">S9のみ</button>
+  <button class="tab-btn" data-mode="s10">S10のみ</button>
+  <button class="tab-btn" data-mode="s11">S11のみ</button>
+  <button class="tab-btn" data-mode="s12">S12のみ</button>
+  <button class="tab-btn" data-mode="s13">S13のみ</button>
+  <button class="tab-btn" data-mode="s14">S14のみ</button>
+  <button class="tab-btn" data-mode="s15">S15のみ</button>
+
+</div>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
